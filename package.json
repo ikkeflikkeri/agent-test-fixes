@@ -1,0 +1,11 @@
+{
+  "name": "agent-test-fixes",
+  "version": "1.0.0",
+  "description": "Test repo for CMA fix agent",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
