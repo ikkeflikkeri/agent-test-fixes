@@ -4,7 +4,7 @@ function processPayment(amount) {
   }
   
   // BUG: This should return the amount, not divide by zero
-  return amount / 0;
+  return amount;
 }
 
 function validateCard(cardNumber) {
